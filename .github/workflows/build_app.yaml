@@ -76,7 +76,7 @@ jobs:
         uses: actions/checkout@v7
 
       - name: Setup uv
-        uses: astral-sh/setup-uv@v10.3.3
+        uses: astral-sh/setup-uv@v10.4.0
         with:
           # The pre-commit cache below is the one this job uses
           enable-cache: false
@@ -121,7 +121,7 @@ jobs:
           python-version-file: '.python-version'
 
       - name: Setup uv
-        uses: astral-sh/setup-uv@v10.3.3
+        uses: astral-sh/setup-uv@v10.4.0
 
       - name: Extract project and Python version
         run: |
@@ -291,7 +291,7 @@ jobs:
           python-version-file: '.python-version'
 
       - name: Setup uv
-        uses: astral-sh/setup-uv@v10.3.3
+        uses: astral-sh/setup-uv@v10.4.0
 
       - name: Extract project version
         run: echo "PROJECT_VERSION=$(sed -n 's/^version = "\(.*\)"/\1/p' pyproject.toml)" >> "$GITHUB_ENV"
@@ -375,7 +375,7 @@ jobs:
           python-version-file: '.python-version'
 
       - name: Setup uv
-        uses: astral-sh/setup-uv@v10.3.3
+        uses: astral-sh/setup-uv@v10.4.0
 
       - name: Create virtual environment
         run: ./automator.sh setup

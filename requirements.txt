@@ -15,7 +15,7 @@ simplejson==4.3.0
 
 # Build tools
 cx_Freeze==8.7.4
-filelock==4.3.2
+filelock==4.3.3
 freeze-core==0.8.1
 packaging==26.4
 setuptools==84.2.1

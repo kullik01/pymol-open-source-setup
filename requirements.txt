@@ -15,8 +15,8 @@ simplejson==4.3.0
 
 # Build tools
 cx_Freeze==8.7.4
-filelock==4.3.3
-freeze-core==0.8.1
+filelock==4.5.1
+freeze-core==0.8.2
 packaging==26.4
 setuptools==84.2.1
 task-automator==0.2.3
@@ -26,5 +26,5 @@ ds-store==1.3.4; sys_platform == "darwin"
 mac-alias==2.2.4; sys_platform == "darwin"
 cabarchive==0.2.5; sys_platform == "win32"
 lief==1.0.0; sys_platform == "win32"
-python-msilib==0.7.3; sys_platform == "win32"
+python-msilib==0.7.4; sys_platform == "win32"
 striprtf==0.0.35; sys_platform == "win32"

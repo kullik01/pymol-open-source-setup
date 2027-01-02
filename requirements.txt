@@ -14,8 +14,8 @@ shiboken6==6.9.3
 simplejson==4.3.0
 
 # Build tools
-cx_Freeze==8.7.4
-filelock==4.5.1
+cx_Freeze==8.8.0
+filelock==4.7.0
 freeze-core==0.8.2
 packaging==26.4
 setuptools==84.2.1
